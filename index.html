@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OLMP - Online Learning Platform</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>OLMP</span>
+            </div>
+
+            <ul class="sidebar-menu">
+
+                <li class="active">
+                    <i class="fas fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </li>
+
+                <li>
+                    <i class="fas fa-book"></i>
+                    <span>Courses</span>
+                </li>
+
+                <li>
+                    <i class="fas fa-history"></i>
+                    <span>Histories</span>
+                </li>
+
+                <li>
+                    <i class="fas fa-comments"></i>
+                    <span>Discussions</span>
+                </li>
+
+                <li>
+                    <i class="fas fa-calendar"></i>
+                    <span>Live Events</span>
+                </li>
+
+            </ul>
+
+            <div class="sidebar-bottom">
+                <i class="fas fa-user-circle"></i>
+                <span>My Profile</span>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Header -->
+            <header class="topbar">
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome back! Continue your learning journey.</p>
+                </div>
+
+                <div class="topbar-right">
+                    <i class="fas fa-bell"></i>
+                    <img src="https://i.pravatar.cc/100?img=12"
+                    alt="Profile">
+                    <span>Student</span>
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Content -->
+            <section class="dashboard-content">
+
+                <h2>My Dashboard</h2>
+                <p class="subtitle">Track your learning progress</p>
+
+                <!-- Stats -->
+                <div class="stats-container">
+
+                    <div class="stat-card">
+                        <i class="fas fa-book-open"></i>
+                        <h3>12</h3>
+                        <p>Total Courses</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>07</h3>
+                        <p>Completed Courses</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>24h</h3>
+                        <p>Learning Hours</p>
+                    </div>
+
+                </div>
+
+<!-- Learning Progress Section -->
+
+<div class="learning-overview">
+
+    <div class="progress-card">
+
+        <h3>Overall Learning Progress</h3>
+        <p>Your learning journey at a glance</p>
+
+        <div class="progress-circle">
+            <span>45%</span>
+        </div>
+
+        <h4>Keep Going!</h4>
+        <p>You are making great progress.</p>
+
+    </div>
+
+
+    <div class="learning-details">
+
+        <h3>Learning Statistics</h3>
+
+        <div class="detail-box">
+            <i class="fas fa-book-open"></i>
+            <div>
+                <h4>24</h4>
+                <p>Lessons Completed</p>
+            </div>
+        </div>
+
+        <div class="detail-box">
+            <i class="fas fa-clock"></i>
+            <div>
+                <h4>12h 30m</h4>
+                <p>Learning Time</p>
+            </div>
+        </div>
+
+        <div class="detail-box">
+            <i class="fas fa-trophy"></i>
+            <div>
+                <h4>07</h4>
+                <p>Achievements</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Recent Activities Section -->
+
+<div class="recent-activities">
+
+    <div class="section-heading">
+        <div>
+            <h3>Recent Activities</h3>
+            <p>Check your latest learning activities</p>
+        </div>
+
+        <a href="#">View All</a>
+    </div>
+
+    <div class="activity-list">
+
+        <div class="activity-item">
+            <div class="activity-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+
+            <div class="activity-info">
+                <h4>HTML Fundamentals Completed</h4>
+                <p>You completed HTML Fundamentals course.</p>
+                <span>Today, 10:30 AM</span>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <div class="activity-icon">
+                <i class="fas fa-play-circle"></i>
+            </div>
+
+            <div class="activity-info">
+                <h4>JavaScript Lesson Watched</h4>
+                <p>You watched Introduction to JavaScript.</p>
+                <span>Yesterday, 02:15 PM</span>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <div class="activity-icon">
+                <i class="fas fa-trophy"></i>
+            </div>
+
+            <div class="activity-info">
+                <h4>Quiz Completed</h4>
+                <p>You successfully completed CSS Quiz.</p>
+                <span>Yesterday, 11:00 AM</span>
+            </div>
+        </div>
+
+        <div class="activity-item">
+            <div class="activity-icon">
+                <i class="fas fa-book"></i>
+            </div>
+
+            <div class="activity-info">
+                <h4>New Course Started</h4>
+                <p>You started Web Development Course.</p>
+                <span>2 Days Ago</span>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+            </section>
+
+<!-- Courses Section -->
+
+<section class="courses-section" id="courses">
+
+    <div class="courses-heading">
+        <div>
+            <h2>Popular Courses</h2>
+            <p>Explore our most popular learning programs</p>
+        </div>
+
+        <a href="#">View All Courses</a>
+    </div>
+
+<!-- Course Search and Filter -->
+
+<div class="course-filters">
+
+    <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input
+            type="text"
+            id="courseSearch"
+            placeholder="Search courses..."
+        >
+    </div>
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="development">Development</option>
+        <option value="design">Design</option>
+        <option value="marketing">Marketing</option>
+    </select>
+
+</div>
+
+    <div class="course-grid">
+
+        <!-- Course 1 -->
+        <div class="course-card"><div class="course-card" data-category="Development"></div>
+
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600"
+            alt="Web Development">
+
+            <div class="course-info">
+                <span class="course-category">Development</span>
+
+                <h3>Complete Web Development</h3>
+
+                <p>Instructor: John Smith</p>
+<button class="view-details-btn" onclick="showCourseDetails('web')">
+    View Details
+</button>
+<button class="enroll-btn" onclick="enrollCourse('Complete Web Development')">
+    Enroll Now
+</button>
+                <div class="course-bottom">
+                    <strong>$49</strong>
+                    <button class="enroll-btn">Enroll Now</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Course 2 -->
+        <div class="course-card"><div class="course-card" data-category="design"></div>
+
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600"
+            alt="Graphic Design">
+
+            <div class="course-info">
+                <span class="course-category">Design</span>
+
+                <h3>Professional Graphic Design</h3>
+
+                <p>Instructor: Sarah Wilson</p>
+<button class="view-details-btn" onclick="showCourseDetails('design')">
+    View Details
+</button>
+
+<button class="enroll-btn" onclick="enrollCourse('Professional Graphic Design')">
+    Enroll Now
+</button>
+                <div class="course-bottom">
+                    <strong>$39</strong>
+                    <button class="enroll-btn">Enroll Now</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- Course 3 -->
+        <div class="course-card"><div class="course-card" data-category="marketing">
+
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+            alt="Digital Marketing">
+
+            <div class="course-info">
+                <span class="course-category">Marketing</span>
+
+                <h3>Digital Marketing Masterclass</h3>
+
+                <p>Instructor: David Miller</p>
+<button class="view-details-btn" onclick="showCourseDetails('marketing')">
+    View Details
+</button>
+
+<button class="enroll-btn" onclick="enrollCourse('Digital Marketing Masterclass')">
+    Enroll Now
+</button>
+                <div class="course-bottom">
+                    <strong>$59</strong>
+                    <button class="enroll-btn">Enroll Now</button>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section class="lesson-section">
+    <h2>My Learning Progress</h2>
+
+    <div class="lesson-card">
+        <h3>Complete Web Development</h3>
+        <p>Lesson 1: HTML Basics</p>
+
+        <button onclick="completeLesson()">
+            Mark Lesson Complete
+        </button>
+
+        <p id="lessonProgress">Progress: 0%</p>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+    </div>
+</section>
+        </main>
+<section class="enrolled-section">
+    <h2>My Enrolled Courses</h2>
+    <div id="enrolledCoursesList">
+        <p>No courses enrolled yet.</p>
+    </div>
+</section>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
